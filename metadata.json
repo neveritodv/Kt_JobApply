@@ -1,0 +1,6 @@
+{
+  "name": "AI Job Hunter",
+  "description": "Personalized job matching, AI resume analysis, interview prep, cover letter tailoring, and job tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
